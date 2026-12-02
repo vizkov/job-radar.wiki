@@ -24,7 +24,7 @@ and click a few settings on GitHub; [Your part](Your-part) lists every one.
 
 | # | Page | What you'll learn |
 |---|---|---|
-| 1 | [Your part](Your-part) | The handful of steps only you can do (a login, a secret, three one-time clicks) |
+| 1 | [Your part](Your-part) | The handful of steps only you can do (a login, a secret, three kinds of one-time click) |
 | 2 | [Using it](Using-it) | What to say to Claude, what happens without you, what it costs, where your data is |
 | 3 | [Board](Board) | How to read your board: the columns, the views, the status card |
 
